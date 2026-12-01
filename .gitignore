@@ -9,6 +9,7 @@
 AGENTS.md
 CLAUDE.md
 .claude/
+.agents/
 
 # The organization profile repository (published as Gamemode-Invasor/.github)
 /org-profile/
